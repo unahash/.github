@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="UNAHASH Ecosystem Architecture">
+  <title>UNAHASH Ecosystem Architecture</title>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1d2a36" stroke-width="1" opacity="0.65"/>
+    </pattern>
+    <radialGradient id="glow-brand" cx="88%" cy="14%" r="45%">
+      <stop offset="0%" stop-color="#be3f1c" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#be3f1c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-mint" cx="12%" cy="92%" r="42%">
+      <stop offset="0%" stop-color="#64dcb0" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#64dcb0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#be3f1c"/>
+      <stop offset="35%" stop-color="#ff916f"/>
+      <stop offset="70%" stop-color="#64dcb0" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#64dcb0" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame-clip">
+      <rect x="0.75" y="0.75" width="1198.5" height="478.5" rx="16"/>
+    </clipPath>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7b93a8"/>
+    </marker>
+    <marker id="arr-brand" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#ff916f"/>
+    </marker>
+    <marker id="arr-mint" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64dcb0"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b9a4e1"/>
+    </marker>
+    
+  </defs>
+  <g clip-path="url(#frame-clip)">
+    <rect width="1200" height="480" fill="#0f161e"/>
+    <rect width="1200" height="480" fill="url(#grid)"/>
+    <rect width="1200" height="480" fill="url(#glow-brand)"/>
+    <rect width="1200" height="480" fill="url(#glow-mint)"/>
+    <rect x="0" y="0" width="1200" height="3" fill="url(#top-accent)"/>
+    
+    <g transform="translate(36 22)">
+      <circle cx="5" cy="6" r="3.5" fill="#be3f1c"/>
+      <text x="16" y="10" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#6d8293">ECOSYSTEM ARCHITECTURE</text>
+      <text x="0" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#eef3f8">UNAHASH End-to-End Open-Source Stack</text>
+    </g>
+    <rect x="934" y="28" width="230" height="24" rx="12.0" fill="#18322a" stroke="#2f5a4c" stroke-width="1"/><circle cx="948.5" cy="40.0" r="3.2" fill="#64dcb0"/><text x="958" y="43.9" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="600" fill="#9fe2ca">4 PUBLIC REPOS · RUST 1.100+</text>
+
+    <!-- TIER 1: UNA FLASH -->
+    <rect x="36" y="76" width="496" height="106" rx="12" fill="#16202b" stroke="#3a4e61" stroke-width="1.2"/>
+    <text x="54" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#eef3f8">UNA Flash</text>
+    <text x="142" y="103" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" fill="#6d8293">unahash/una-flash</text>
+    <rect x="414" y="88" width="100" height="22" rx="11.0" fill="#2b1814" stroke="#6e3222" stroke-width="1"/><text x="423" y="102.5" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10" font-weight="600" fill="#ff916f">AGPL-3.0-only</text>
+    <text x="54" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#9eb0c0">Desktop / CLI / Android Installer &amp; Cryptographic Verifier</text>
+    <rect x="54" y="138" width="140" height="30" rx="6" fill="#111922" stroke="#2a3947" stroke-width="1"/>
+    <text x="124" y="157" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="600" fill="#eef3f8">Pure-Rust SSH</text>
+    <rect x="204" y="138" width="156" height="30" rx="6" fill="#18322a" stroke="#2f5a4c" stroke-width="1"/>
+    <text x="282" y="157" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="600" fill="#9fe2ca">Ed25519 Fail-Closed</text>
+    <rect x="370" y="138" width="144" height="30" rx="6" fill="#111922" stroke="#2a3947" stroke-width="1"/>
+    <text x="442" y="157" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="600" fill="#eef3f8">Atomic NAND / SD</text>
+
+    <!-- TIER 1: SIGNED RELEASES & POOLS -->
+    <rect x="668" y="76" width="496" height="106" rx="12" fill="#16202b" stroke="#3a4e61" stroke-width="1.2"/>
+    <text x="686" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#eef3f8">Signed Releases &amp; Mining Pools</text>
+    <rect x="1042" y="88" width="100" height="22" rx="11.0" fill="#18322a" stroke="#2f5a4c" stroke-width="1"/><text x="1051" y="102.5" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10" font-weight="600" fill="#9fe2ca">ED25519 + SV2</text>
+    <text x="686" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#9eb0c0">Distribution Trust Anchors &amp; Native Stratum V2 Transport</text>
+    <rect x="686" y="138" width="224" height="30" rx="6" fill="#111922" stroke="#2a3947" stroke-width="1"/>
+    <text x="798" y="157" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="600" fill="#eef3f8">releases / hub.unahash.com</text>
+    <rect x="920" y="138" width="226" height="30" rx="6" fill="#252036" stroke="#473c61" stroke-width="1"/>
+    <text x="1033" y="157" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="600" fill="#cbb9ec">UNA SV2 Pool (ext 0x5343)</text>
+
+    <!-- TIER 2: UNA OS -->
+    <rect x="36" y="224" width="496" height="118" rx="12" fill="#16202b" stroke="#3a4e61" stroke-width="1.2"/>
+    <text x="54" y="251" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#eef3f8">UNA OS</text>
+    <text x="122" y="251" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" fill="#6d8293">unahash/una-os</text>
+    <rect x="414" y="236" width="100" height="22" rx="11.0" fill="#2b1814" stroke="#6e3222" stroke-width="1"/><text x="423" y="250.5" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10" font-weight="600" fill="#ff916f">AGPL-3.0-only</text>
+    <text x="54" y="273" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#9eb0c0">On-Device Mining OS Stack for Antminer Z15 Series Controllers</text>
+    <rect x="54" y="286" width="144" height="42" rx="7" fill="#111922" stroke="#2a3947" stroke-width="1"/>
+    <text x="126" y="304" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#eef3f8">una-ui</text>
+    <text x="126" y="320" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#9eb0c0">:8080 · 9 Locales</text>
+
+    <rect x="208" y="286" width="152" height="42" rx="7" fill="#111922" stroke="#2a3947" stroke-width="1"/>
+    <text x="284" y="304" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#eef3f8">una-backend</text>
+    <text x="284" y="320" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#9eb0c0">127.0.0.1 · Ed25519 OTA</text>
+
+    <rect x="370" y="286" width="144" height="42" rx="7" fill="#111922" stroke="#2a3947" stroke-width="1"/>
+    <text x="442" y="304" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#eef3f8">una-runtime</text>
+    <text x="442" y="320" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#9eb0c0">Supervisor &amp; Boot Proof</text>
+
+    <!-- TIER 2: UNA AXE (Standalone ESP32-S3 Firmware) -->
+    <rect x="668" y="224" width="496" height="118" rx="12" fill="#16202b" stroke="#3a4e61" stroke-width="1.2"/>
+    <text x="686" y="251" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#eef3f8">UNA Axe</text>
+    <text x="762" y="251" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" fill="#6d8293">unahash/una-axe</text>
+    <rect x="1022" y="236" width="119" height="22" rx="11.0" fill="#252036" stroke="#473c61" stroke-width="1"/><text x="1031" y="250.5" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10" font-weight="600" fill="#cbb9ec">GPL-3.0-or-later</text>
+    <text x="686" y="273" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#9eb0c0">Bitaxe &amp; NerdQAxe++ Standalone ESP32-S3 Firmware (Wi-Fi)</text>
+    <rect x="686" y="286" width="146" height="42" rx="7" fill="#111922" stroke="#2a3947" stroke-width="1"/>
+    <text x="759" y="304" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#eef3f8">BM13xx Drivers</text>
+    <text x="759" y="320" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#9eb0c0">On-Chip HW Safety</text>
+
+    <rect x="842" y="286" width="150" height="42" rx="7" fill="#252036" stroke="#473c61" stroke-width="1"/>
+    <text x="917" y="304" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#cbb9ec">UNA_SV2 + SV1</text>
+    <text x="917" y="320" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#9eb0c0">ext 0x5343 · BIP 320</text>
+
+    <rect x="1002" y="286" width="144" height="42" rx="7" fill="#111922" stroke="#2a3947" stroke-width="1"/>
+    <text x="1074" y="304" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#eef3f8">42 KB Web UI</text>
+    <text x="1074" y="320" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#9eb0c0">Wi-Fi · Manual OTA</text>
+
+    <!-- TIER 3: FOUNDATION BAR una-libs -->
+    <rect x="36" y="378" width="1128" height="82" rx="12" fill="#121b24" stroke="#3a4e61" stroke-width="1.2"/>
+    <text x="52" y="399" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" font-weight="700" fill="#eef3f8">FOUNDATION · unahash/una-libs</text>
+    <text x="275" y="399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6d8293">Shared Rust wire contracts, SV2 framing, Equihash verifier, Stratum codecs &amp; Linux NAND MTD</text>
+    <rect x="1078" y="386" width="62" height="20" rx="10.0" fill="#18322a" stroke="#2f5a4c" stroke-width="1"/><text x="1087" y="399.5" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10" font-weight="600" fill="#9fe2ca">MPL-2.0</text>
+    <rect x="52" y="410" width="208" height="38" rx="7" fill="#2b1814" stroke="#6e3222" stroke-width="1"/><text x="156.0" y="426" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#ff916f">una-libs</text><text x="156.0" y="441" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#9eb0c0">Contracts &amp; Ed25519</text>
+    <rect x="274" y="410" width="208" height="38" rx="7" fill="#252036" stroke="#473c61" stroke-width="1"/><text x="378.0" y="426" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#cbb9ec">una-sv2-wire</text><text x="378.0" y="441" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#9eb0c0">SV2 ext 0x5343</text>
+    <rect x="496" y="410" width="208" height="38" rx="7" fill="#18322a" stroke="#2f5a4c" stroke-width="1"/><text x="600.0" y="426" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#9fe2ca">una-equihash-verifier</text><text x="600.0" y="441" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#9eb0c0">Equihash (200,9)</text>
+    <rect x="718" y="410" width="208" height="38" rx="7" fill="#111922" stroke="#2a3947" stroke-width="1"/><text x="822.0" y="426" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#eef3f8">una-stratum-codec</text><text x="822.0" y="441" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#9eb0c0">SV1 + ZEC V2</text>
+    <rect x="940" y="410" width="208" height="38" rx="7" fill="#111922" stroke="#2a3947" stroke-width="1"/><text x="1044.0" y="426" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#eef3f8">una-mtd</text><text x="1044.0" y="441" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#9eb0c0">Linux NAND MTD</text>
+
+    <!-- CONNECTORS -->
+    <!-- Releases -> UNA Flash (Ed25519 signed catalog) -->
+    <line x1="666" y1="129" x2="534" y2="129" stroke="#64dcb0" stroke-width="1.8" marker-end="url(#arr-mint)"/>
+    <rect x="571.0" y="119.0" width="58" height="20" rx="10" fill="#18322a" stroke="#2f5a4c" stroke-width="1"/><text x="600.0" y="132.6" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" font-weight="600" fill="#9fe2ca">Ed25519</text>
+
+    <!-- UNA Flash -> UNA OS (SSH Atomic NAND / SD) -->
+    <line x1="284" y1="184" x2="284" y2="222" stroke="#ff916f" stroke-width="1.8" marker-end="url(#arr-brand)"/>
+    <rect x="194.0" y="193.0" width="180" height="20" rx="10" fill="#2b1814" stroke="#6e3222" stroke-width="1"/><text x="284.0" y="206.6" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10" font-weight="600" fill="#ff916f">SSH Atomic NAND / FAT32 SD</text>
+
+    <!-- UNA Axe <-> UNA SV2 Pool (WSS + TLS + ext 0x5343) -->
+    <line x1="916" y1="222" x2="916" y2="184" stroke="#b9a4e1" stroke-width="1.8" marker-start="url(#arr-violet)" marker-end="url(#arr-violet)"/>
+    <rect x="826.0" y="193.0" width="180" height="20" rx="10" fill="#252036" stroke="#473c61" stroke-width="1"/><text x="916.0" y="206.6" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="10" font-weight="600" fill="#cbb9ec">WSS + TLS + SV2 ext 0x5343</text>
+
+    <!-- una-libs -> UNA OS (una-libs crate) -->
+    <line x1="156" y1="376" x2="156" y2="344" stroke="#ff916f" stroke-width="1.8" marker-end="url(#arr-brand)"/>
+    <rect x="106.0" y="350.0" width="100" height="20" rx="10" fill="#2b1814" stroke="#6e3222" stroke-width="1"/><text x="156.0" y="363.6" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" font-weight="600" fill="#ff916f">una-libs crate</text>
+
+    <!-- una-libs -> UNA Axe (una-sv2-wire crate) -->
+    <line x1="775" y1="376" x2="775" y2="344" stroke="#b9a4e1" stroke-width="1.8" marker-end="url(#arr-violet)"/>
+    <rect x="713.0" y="350.0" width="124" height="20" rx="10" fill="#252036" stroke="#473c61" stroke-width="1"/><text x="775.0" y="363.6" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" font-weight="600" fill="#cbb9ec">una-sv2-wire crate</text>
+
+    <!-- Compatible contract note connector (dashed, cleanly inside 136px center channel!) -->
+    <path d="M 460 376 L 460 360 L 600 360 L 600 164 L 534 164" fill="none" stroke="#7b93a8" stroke-width="1.3" stroke-dasharray="4 4" marker-end="url(#arr)"/>
+    <rect x="552.5" y="250.0" width="95" height="20" rx="10" fill="#0f161e" stroke="#3a4e61" stroke-width="1"/><text x="600.0" y="263.6" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', 'Noto Sans Mono', 'DejaVu Sans Mono', Consolas, monospace" font-size="9" font-weight="600" fill="#9eb0c0">wire contracts</text>
+    
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="478.5" rx="16" fill="none" stroke="#2a3947" stroke-width="1.5"/>
+</svg>
