@@ -28,7 +28,7 @@
     <td width="50%" valign="top">
       <h3><a href="https://github.com/unahash/una-flash">unahash/una-flash</a></h3>
       <p><code>AGPL-3.0-only</code> · <code>Rust 1.100+</code> · <code>Desktop / Android</code></p>
-      <p>Cross-platform installer and fail-closed Ed25519 release verifier for Antminer Z15 series controllers with pure-Rust SSH, atomic NAND rollback, and safe FAT32 recovery SD preparation.</p>
+      <p>Cross-platform GUI/Android installer and fail-closed Ed25519 release verifier for Antminer Z15 series controllers with pure-Rust SSH, atomic NAND rollback, and safe FAT32 recovery SD preparation.</p>
     </td>
   </tr>
   <tr>
@@ -41,6 +41,13 @@
       <h3><a href="https://github.com/unahash/una-axe">unahash/una-axe</a></h3>
       <p><code>GPL-3.0-or-later</code> · <code>Rust (ESP32-S3)</code> · <code>Web</code></p>
       <p>Bitaxe, NerdAxe, and NerdQAxe++ standalone ESP32-S3 Wi-Fi firmware (fork of <code>dvb-WarpAxe</code>) with BM13xx drivers, native UNA SV2 (<code>ext 0x5343</code>), on-chip hardware safety, and a 42 KB UNA OS Web UI.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/unahash/una-bitmain-unlock">unahash/una-bitmain-unlock</a></h3>
+      <p><code>AGPL-3.0-only</code> · <code>Python / Shell</code> · <code>Utility</code></p>
+      <p>SSH unlock utility for Bitmain Antminer Z-series controllers via the <code>upgrade.cgi</code> recovery/unlock workflow.</p>
     </td>
   </tr>
 </table>
@@ -72,7 +79,7 @@
 
 | License | Applies To | Rationale |
 | :--- | :--- | :--- |
-| `AGPL-3.0-only` | [`una-os`](https://github.com/unahash/una-os), [`una-flash`](https://github.com/unahash/una-flash) | End-user installers and network-accessible OS services remain auditable and open. |
+| `AGPL-3.0-only` | [`una-os`](https://github.com/unahash/una-os), [`una-flash`](https://github.com/unahash/una-flash), [`una-bitmain-unlock`](https://github.com/unahash/una-bitmain-unlock) | End-user installers, unlock utilities, and network-accessible OS services remain auditable and open. |
 | `MPL-2.0` | [`una-libs`](https://github.com/unahash/una-libs) | Permissive file-level copyleft so shared wire contracts and protocol codecs remain easy to integrate across projects. |
 | `GPL-3.0-or-later` | [`una-axe`](https://github.com/unahash/una-axe) | Preserves upstream license compatibility with [`dvb-projekt/dvb-WarpAxe`](https://github.com/dvb-projekt/dvb-WarpAxe). |
 
