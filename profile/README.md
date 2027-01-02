@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://unahash.com"><img alt="Website" src="https://img.shields.io/badge/web-unahash.com-be3f1c?style=flat-square" /></a>
   <a href="https://docs.unahash.com"><img alt="Documentation" src="https://img.shields.io/badge/docs-docs.unahash.com-16202b?style=flat-square" /></a>
-  <a href="https://releases.unahash.com"><img alt="Releases" src="https://img.shields.io/badge/releases-releases.unahash.com-18322a?style=flat-square" /></a>
+  <a href="https://unahash.com/releases/"><img alt="Releases" src="https://img.shields.io/badge/releases-unahash.com%2Freleases-18322a?style=flat-square" /></a>
   <a href="https://hub.unahash.com"><img alt="OCI Hub" src="https://img.shields.io/badge/hub-hub.unahash.com-252036?style=flat-square" /></a>
   <a href="https://www.reddit.com/r/unahash/"><img alt="Reddit r/unahash" src="https://img.shields.io/badge/reddit-r%2Funahash-ff4500?style=flat-square" /></a>
 </p>
@@ -27,7 +27,7 @@
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/unahash/una-flash">unahash/una-flash</a></h3>
-      <p><code>AGPL-3.0-only</code> · <code>Rust 1.100+</code> · <code>Desktop / CLI / Android</code></p>
+      <p><code>AGPL-3.0-only</code> · <code>Rust 1.100+</code> · <code>Desktop / Android</code></p>
       <p>Cross-platform installer and fail-closed Ed25519 release verifier for Antminer Z15 series controllers with pure-Rust SSH, atomic NAND rollback, and safe FAT32 recovery SD preparation.</p>
     </td>
   </tr>
@@ -62,7 +62,7 @@
 ## Engineering Pillars
 
 - **Memory-safe Rust** — shared protocol and contract crates target Rust `1.100+` with `#![forbid(unsafe_code)]` (isolating platform-specific Linux MTD `ioctl` paths with `#![deny(unsafe_op_in_unsafe_fn)]`).
-- **Fail-closed cryptographic verification** — release catalogs (`catalog-v1.json`, `catalog-v2.json`, `unaflash.json`), OTA board-support bundles, and local `manual-NAND` archives fail closed unless backed by valid Ed25519 signatures and full SHA-256 digests.
+- **Fail-closed cryptographic verification** — Split Catalog v3 release catalogs (`index.json`, `asic-*.json`, `una-axe.json`, `unaflash.json` on `hub.unahash.com`), OTA board-support bundles, and local `manual-NAND` archives fail closed unless backed by valid Ed25519 signatures and full SHA-256 digests.
 - **Atomic NAND rollback safety** — controller flashing backs up live `mtd1` partitions, validates full 32 MiB readback SHA-256 digests, and rolls back automatically on write failure.
 - **Open Stratum V2 transport** — canonical binary framing and `ext 0x5343` JSON extension messages with BIP 320 `version-rolling`, shared directly across embedded ESP32-S3 miners and mining infrastructure via `una-sv2-wire`.
 
@@ -84,7 +84,7 @@
 <p align="center">
   <a href="https://unahash.com">Website</a> ·
   <a href="https://docs.unahash.com">Documentation</a> ·
-  <a href="https://releases.unahash.com">Releases</a> ·
+  <a href="https://unahash.com/releases/">Releases</a> ·
   <a href="https://hub.unahash.com">OCI Hub</a> ·
   <a href="https://www.reddit.com/r/unahash/">r/unahash</a> ·
   <a href="mailto:info@unahash.com">info@unahash.com</a>
